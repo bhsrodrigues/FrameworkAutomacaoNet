@@ -1,0 +1,142 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Github\\FrameworkAutomacaoNetV2\\FrameworkAutomacaoNetV\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2C75F83C-F81E-4E69-B91A-39360461C303}|FrameworkAutomacaoNetV\\FrameworkAutomacaoNet.Tests.csproj|d:\\github\\frameworkautomacaonetv2\\frameworkautomacaonetv\\frameworkautomacaonetv\\hooks\\hookslogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C75F83C-F81E-4E69-B91A-39360461C303}|FrameworkAutomacaoNetV\\FrameworkAutomacaoNet.Tests.csproj|solutionrelative:frameworkautomacaonetv\\hooks\\hookslogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C75F83C-F81E-4E69-B91A-39360461C303}|FrameworkAutomacaoNetV\\FrameworkAutomacaoNet.Tests.csproj|d:\\github\\frameworkautomacaonetv2\\frameworkautomacaonetv\\frameworkautomacaonetv\\stepdefinitions\\demosaucestepdefinitions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C75F83C-F81E-4E69-B91A-39360461C303}|FrameworkAutomacaoNetV\\FrameworkAutomacaoNet.Tests.csproj|solutionrelative:frameworkautomacaonetv\\stepdefinitions\\demosaucestepdefinitions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C75F83C-F81E-4E69-B91A-39360461C303}|FrameworkAutomacaoNetV\\FrameworkAutomacaoNet.Tests.csproj|d:\\github\\frameworkautomacaonetv2\\frameworkautomacaonetv\\frameworkautomacaonetv\\features\\01demosaucelogin.feature||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{2C75F83C-F81E-4E69-B91A-39360461C303}|FrameworkAutomacaoNetV\\FrameworkAutomacaoNet.Tests.csproj|solutionrelative:frameworkautomacaonetv\\features\\01demosaucelogin.feature||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F65DD6D2-6308-4D41-BE98-B87C3DA4BF8C}|FrameworkAutomacaoNet.WebDriver\\FrameworkAutomacaoNet.WebDriverUI.csproj|d:\\github\\frameworkautomacaonetv2\\frameworkautomacaonetv\\frameworkautomacaonet.webdriver\\driverfactory\\webdriverfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F65DD6D2-6308-4D41-BE98-B87C3DA4BF8C}|FrameworkAutomacaoNet.WebDriver\\FrameworkAutomacaoNet.WebDriverUI.csproj|solutionrelative:frameworkautomacaonet.webdriver\\driverfactory\\webdriverfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F65DD6D2-6308-4D41-BE98-B87C3DA4BF8C}|FrameworkAutomacaoNet.WebDriver\\FrameworkAutomacaoNet.WebDriverUI.csproj|d:\\github\\frameworkautomacaonetv2\\frameworkautomacaonetv\\frameworkautomacaonet.webdriver\\pageobjects\\saucedemopage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F65DD6D2-6308-4D41-BE98-B87C3DA4BF8C}|FrameworkAutomacaoNet.WebDriver\\FrameworkAutomacaoNet.WebDriverUI.csproj|solutionrelative:frameworkautomacaonet.webdriver\\pageobjects\\saucedemopage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D26E9A65-DD23-4E69-939A-53585ABDD951}|FrameworkAutomacaoNet.API\\FrameworkAutomacaoNet.API.csproj|d:\\github\\frameworkautomacaonetv2\\frameworkautomacaonetv\\frameworkautomacaonet.api\\frameworkautomacaonet.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D26E9A65-DD23-4E69-939A-53585ABDD951}|FrameworkAutomacaoNet.API\\FrameworkAutomacaoNet.API.csproj|solutionrelative:frameworkautomacaonet.api\\frameworkautomacaonet.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C75F83C-F81E-4E69-B91A-39360461C303}|FrameworkAutomacaoNetV\\FrameworkAutomacaoNet.Tests.csproj|d:\\github\\frameworkautomacaonetv2\\frameworkautomacaonetv\\frameworkautomacaonetv\\support\\webdrivercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C75F83C-F81E-4E69-B91A-39360461C303}|FrameworkAutomacaoNetV\\FrameworkAutomacaoNet.Tests.csproj|solutionrelative:frameworkautomacaonetv\\support\\webdrivercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DemoSauceStepDefinitions.cs",
+              "DocumentMoniker": "D:\\Github\\FrameworkAutomacaoNetV2\\FrameworkAutomacaoNetV\\FrameworkAutomacaoNetV\\StepDefinitions\\DemoSauceStepDefinitions.cs",
+              "RelativeDocumentMoniker": "FrameworkAutomacaoNetV\\StepDefinitions\\DemoSauceStepDefinitions.cs",
+              "ToolTip": "D:\\Github\\FrameworkAutomacaoNetV2\\FrameworkAutomacaoNetV\\FrameworkAutomacaoNetV\\StepDefinitions\\DemoSauceStepDefinitions.cs",
+              "RelativeToolTip": "FrameworkAutomacaoNetV\\StepDefinitions\\DemoSauceStepDefinitions.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T18:12:33.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HooksLogin.cs",
+              "DocumentMoniker": "D:\\Github\\FrameworkAutomacaoNetV2\\FrameworkAutomacaoNetV\\FrameworkAutomacaoNetV\\Hooks\\HooksLogin.cs",
+              "RelativeDocumentMoniker": "FrameworkAutomacaoNetV\\Hooks\\HooksLogin.cs",
+              "ToolTip": "D:\\Github\\FrameworkAutomacaoNetV2\\FrameworkAutomacaoNetV\\FrameworkAutomacaoNetV\\Hooks\\HooksLogin.cs",
+              "RelativeToolTip": "FrameworkAutomacaoNetV\\Hooks\\HooksLogin.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T04:09:05.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "01DemoSauceLogin.feature",
+              "DocumentMoniker": "D:\\Github\\FrameworkAutomacaoNetV2\\FrameworkAutomacaoNetV\\FrameworkAutomacaoNetV\\Features\\01DemoSauceLogin.feature",
+              "RelativeDocumentMoniker": "FrameworkAutomacaoNetV\\Features\\01DemoSauceLogin.feature",
+              "ToolTip": "D:\\Github\\FrameworkAutomacaoNetV2\\FrameworkAutomacaoNetV\\FrameworkAutomacaoNetV\\Features\\01DemoSauceLogin.feature",
+              "RelativeToolTip": "FrameworkAutomacaoNetV\\Features\\01DemoSauceLogin.feature",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAI8SURBVDhPddBPiNR1GMfx1/c36\u002Bx/29Ylf7NUrriiKIhhHYKgdMMgukXNEBSCFEInb3WKghYCIRBBOnjpoLOHBMsOQaBQQhc71EFrUwmUmdm1Nqddnd119tth9zc7s9hz\u002B36ez\u002Bf9PN8neFSdSwcFe7AdDwW3NF33VnWhwxdjDJ0CptIjOI496FrrLOFXTCpVz7dH1gHltAcn8D50J3mLK0uSkOhO8h40G5nzAyGcUKw0IWkBeA/HYO9ju/w4ccHezbu8M/aGy4fOC\u002BuzPhLjy9ljFVBOh/AJcsP5IfXledv6n/L8yLNeLUy4//CBKGaZXnzqm9Gg9YVyWkR5W/\u002BTLh38yve1H3z\u002B2xf\u002BXvrHcH7IX4tzZhbvZgBr19qpVL2RfWE/3LlfcebmWV0hp9aYVWvMulaf3hi2Nni/tht0QTOu\u002BHPhtmv1aY3mYss9PjBmct\u002BHDqcvtTT0awPchPHB7U4dmHRo6wtGurfYkn9coecJuZDzSnrQ6QOftQNua91gKt0h\u002Bj0IyY6BMfeW665MfO3k9Bm7N4/bPTju9StH9eX6VBo1aBC3KtXqqxsUqzfwZRT9MX/L4KYBISR\u002BnvvFT3evGu1NNeNKFoazSrX6\u002BgZQTkdxEc/AcH7I3NI9SUj0dfX6d3k\u002Bc84I8UXF2vVOAJxLRwSn8Rp6OnqrtYCiUvXbTOgEwFRhk\u002Bg54jG83dap4l2l6sU27RGArKYKh8X4He7gAuFjpcrMRtv/A8qFp4n7cFXSrHhzdqMD/AfXwLdp/4rZ5QAAAABJRU5ErkJggg==",
+              "WhenOpened": "2025-08-07T21:11:27.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WebDriverFactory.cs",
+              "DocumentMoniker": "D:\\Github\\FrameworkAutomacaoNetV2\\FrameworkAutomacaoNetV\\FrameworkAutomacaoNet.WebDriver\\DriverFactory\\WebDriverFactory.cs",
+              "RelativeDocumentMoniker": "FrameworkAutomacaoNet.WebDriver\\DriverFactory\\WebDriverFactory.cs",
+              "ToolTip": "D:\\Github\\FrameworkAutomacaoNetV2\\FrameworkAutomacaoNetV\\FrameworkAutomacaoNet.WebDriver\\DriverFactory\\WebDriverFactory.cs",
+              "RelativeToolTip": "FrameworkAutomacaoNet.WebDriver\\DriverFactory\\WebDriverFactory.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowCEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T20:17:19.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SauceDemoPage.cs",
+              "DocumentMoniker": "D:\\Github\\FrameworkAutomacaoNetV2\\FrameworkAutomacaoNetV\\FrameworkAutomacaoNet.WebDriver\\PageObjects\\SauceDemoPage.cs",
+              "RelativeDocumentMoniker": "FrameworkAutomacaoNet.WebDriver\\PageObjects\\SauceDemoPage.cs",
+              "ToolTip": "D:\\Github\\FrameworkAutomacaoNetV2\\FrameworkAutomacaoNetV\\FrameworkAutomacaoNet.WebDriver\\PageObjects\\SauceDemoPage.cs",
+              "RelativeToolTip": "FrameworkAutomacaoNet.WebDriver\\PageObjects\\SauceDemoPage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T21:46:03.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WebDriverContext.cs",
+              "DocumentMoniker": "D:\\Github\\FrameworkAutomacaoNetV2\\FrameworkAutomacaoNetV\\FrameworkAutomacaoNetV\\Support\\WebDriverContext.cs",
+              "RelativeDocumentMoniker": "FrameworkAutomacaoNetV\\Support\\WebDriverContext.cs",
+              "ToolTip": "D:\\Github\\FrameworkAutomacaoNetV2\\FrameworkAutomacaoNetV\\FrameworkAutomacaoNetV\\Support\\WebDriverContext.cs",
+              "RelativeToolTip": "FrameworkAutomacaoNetV\\Support\\WebDriverContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T05:19:10.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrameworkAutomacaoNet.API.csproj",
+              "DocumentMoniker": "D:\\Github\\FrameworkAutomacaoNetV2\\FrameworkAutomacaoNetV\\FrameworkAutomacaoNet.API\\FrameworkAutomacaoNet.API.csproj",
+              "RelativeDocumentMoniker": "FrameworkAutomacaoNet.API\\FrameworkAutomacaoNet.API.csproj",
+              "ToolTip": "D:\\Github\\FrameworkAutomacaoNetV2\\FrameworkAutomacaoNetV\\FrameworkAutomacaoNet.API\\FrameworkAutomacaoNet.API.csproj",
+              "RelativeToolTip": "FrameworkAutomacaoNet.API\\FrameworkAutomacaoNet.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-05T21:01:17.259Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

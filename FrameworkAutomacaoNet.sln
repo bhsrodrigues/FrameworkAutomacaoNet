@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FrameworkAutomacaoNet.Tests", "FrameworkAutomacaoNet\FrameworkAutomacaoNet.Tests.csproj", "{2C75F83C-F81E-4E69-B91A-39360461C303}"
+	ProjectSection(ProjectDependencies) = postProject
+		{F65DD6D2-6308-4D41-BE98-B87C3DA4BF8C} = {F65DD6D2-6308-4D41-BE98-B87C3DA4BF8C}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FrameworkAutomacaoNet.WebDriverUI", "FrameworkAutomacaoNet.WebDriver\FrameworkAutomacaoNet.WebDriverUI.csproj", "{F65DD6D2-6308-4D41-BE98-B87C3DA4BF8C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FrameworkAutomacaoNet.DB", "FrameworkAutomacaoNet.DB\FrameworkAutomacaoNet.DB.csproj", "{90076222-9282-4591-83E6-B8FB5C2456EC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FrameworkAutomacaoNet.API", "FrameworkAutomacaoNet.API\FrameworkAutomacaoNet.API.csproj", "{D26E9A65-DD23-4E69-939A-53585ABDD951}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2C75F83C-F81E-4E69-B91A-39360461C303}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2C75F83C-F81E-4E69-B91A-39360461C303}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2C75F83C-F81E-4E69-B91A-39360461C303}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2C75F83C-F81E-4E69-B91A-39360461C303}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F65DD6D2-6308-4D41-BE98-B87C3DA4BF8C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F65DD6D2-6308-4D41-BE98-B87C3DA4BF8C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F65DD6D2-6308-4D41-BE98-B87C3DA4BF8C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F65DD6D2-6308-4D41-BE98-B87C3DA4BF8C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{90076222-9282-4591-83E6-B8FB5C2456EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{90076222-9282-4591-83E6-B8FB5C2456EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{90076222-9282-4591-83E6-B8FB5C2456EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{90076222-9282-4591-83E6-B8FB5C2456EC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D26E9A65-DD23-4E69-939A-53585ABDD951}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D26E9A65-DD23-4E69-939A-53585ABDD951}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D26E9A65-DD23-4E69-939A-53585ABDD951}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D26E9A65-DD23-4E69-939A-53585ABDD951}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1B0A2377-ABCE-4171-BACE-7B34F704FAB6}
+	EndGlobalSection
+EndGlobal

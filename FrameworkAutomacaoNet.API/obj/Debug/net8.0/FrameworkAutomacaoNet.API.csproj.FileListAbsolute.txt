@@ -1,0 +1,11 @@
+D:\Github\FrameworkAutomacaoNetV2\FrameworkAutomacaoNetV\FrameworkAutomacaoNet.API\bin\Debug\net8.0\FrameworkAutomacaoNet.API.deps.json
+D:\Github\FrameworkAutomacaoNetV2\FrameworkAutomacaoNetV\FrameworkAutomacaoNet.API\bin\Debug\net8.0\FrameworkAutomacaoNet.API.dll
+D:\Github\FrameworkAutomacaoNetV2\FrameworkAutomacaoNetV\FrameworkAutomacaoNet.API\bin\Debug\net8.0\FrameworkAutomacaoNet.API.pdb
+D:\Github\FrameworkAutomacaoNetV2\FrameworkAutomacaoNetV\FrameworkAutomacaoNet.API\obj\Debug\net8.0\FrameworkAutomacaoNet.API.GeneratedMSBuildEditorConfig.editorconfig
+D:\Github\FrameworkAutomacaoNetV2\FrameworkAutomacaoNetV\FrameworkAutomacaoNet.API\obj\Debug\net8.0\FrameworkAutomacaoNet.API.AssemblyInfoInputs.cache
+D:\Github\FrameworkAutomacaoNetV2\FrameworkAutomacaoNetV\FrameworkAutomacaoNet.API\obj\Debug\net8.0\FrameworkAutomacaoNet.API.AssemblyInfo.cs
+D:\Github\FrameworkAutomacaoNetV2\FrameworkAutomacaoNetV\FrameworkAutomacaoNet.API\obj\Debug\net8.0\FrameworkAutomacaoNet.API.csproj.CoreCompileInputs.cache
+D:\Github\FrameworkAutomacaoNetV2\FrameworkAutomacaoNetV\FrameworkAutomacaoNet.API\obj\Debug\net8.0\FrameworkAutomacaoNet.API.dll
+D:\Github\FrameworkAutomacaoNetV2\FrameworkAutomacaoNetV\FrameworkAutomacaoNet.API\obj\Debug\net8.0\refint\FrameworkAutomacaoNet.API.dll
+D:\Github\FrameworkAutomacaoNetV2\FrameworkAutomacaoNetV\FrameworkAutomacaoNet.API\obj\Debug\net8.0\FrameworkAutomacaoNet.API.pdb
+D:\Github\FrameworkAutomacaoNetV2\FrameworkAutomacaoNetV\FrameworkAutomacaoNet.API\obj\Debug\net8.0\ref\FrameworkAutomacaoNet.API.dll
